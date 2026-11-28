@@ -3,7 +3,10 @@
 Адаптивный лендинг для приложения по управлению бюджетом CloudBudget.
 
 ## 🚀 Демо
-Посмотреть живую версию сайта можно здесь: [petrlevchenko.github.io/CloudBudget/](https://petrlevchenko.github.io/CloudBudget/)
+
+<a href="https://petrlevchenko.github.io/CloudBudget/">
+  <img src="https://github.com/PetrLevchenko/CloudBudget/blob/main/img/preview_cloud_budget.png?raw=true" alt="Превью проекта" width="400">
+</a>
 
 ## 🛠 Технологии
 * HTML5 (семантическая верстка)
